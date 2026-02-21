@@ -1,0 +1,150 @@
+Image,Actual_Class,Predicted_Class,Width_mm,Density_%,Severity
+IMG-20250727-WA0028.jpg,Alligator Cracks_,Alligator_Cracks_,1.81,56.31,High
+IMG-20250918-WA0059.jpg,Alligator Cracks_,Alligator_Cracks_,1.64,49.51,High
+IMG-20250918-WA0060.jpg,Alligator Cracks_,Transverse_,1.64,49.18,Low
+IMG-20250918-WA0063.jpg,Alligator Cracks_,Transverse_,1.67,50.25,Low
+IMG-20250918-WA0064.jpg,Alligator Cracks_,Transverse_,1.64,48.53,Low
+IMG-20250920-WA0044.jpg,Alligator Cracks_,Transverse_,1.91,58.88,Low
+IMG-20250920-WA0047.jpg,Alligator Cracks_,Alligator_Cracks_,1.87,54.44,High
+IMG-20250920-WA0086.jpg,Alligator Cracks_,Longitudinal_Cracks_,1.8,54.75,Low
+IMG-20250920-WA0565.jpg,Alligator Cracks_,Alligator_Cracks_,1.76,54.61,High
+IMG-20250920-WA0602.jpg,Alligator Cracks_,Alligator_Cracks_,1.77,54.8,High
+IMG-20250920-WA0621.jpg,Alligator Cracks_,Alligator_Cracks_,1.78,55.02,High
+IMG-20250920-WA0631.jpg,Alligator Cracks_,Alligator_Cracks_,1.74,53.53,High
+IMG-20250920-WA0807.jpg,Alligator Cracks_,Alligator_Cracks_,1.81,56.38,High
+IMG-20250920-WA0853.jpg,Alligator Cracks_,Alligator_Cracks_,1.85,56.09,High
+IMG-20250920-WA0855.jpg,Alligator Cracks_,Alligator_Cracks_,1.86,56.36,High
+IMG-20250920-WA0857.jpg,Alligator Cracks_,Alligator_Cracks_,1.85,57.02,High
+IMG-20250920-WA0861.jpg,Alligator Cracks_,Alligator_Cracks_,1.87,56.75,High
+IMG-20250920-WA0880.jpg,Alligator Cracks_,Alligator_Cracks_,1.84,56.0,High
+IMG-20250920-WA0889.jpg,Alligator Cracks_,Alligator_Cracks_,1.85,57.09,High
+IMG-20250920-WA0915.jpg,Alligator Cracks_,Alligator_Cracks_,1.81,56.04,High
+IMG-20250920-WA0918.jpg,Alligator Cracks_,Alligator_Cracks_,1.8,55.96,High
+IMG-20250920-WA0965.jpg,Alligator Cracks_,Alligator_Cracks_,1.79,55.83,High
+IMG-20250920-WA1161.jpg,Alligator Cracks_,Alligator_Cracks_,1.73,53.29,High
+IMG-20250920-WA1164.jpg,Alligator Cracks_,Alligator_Cracks_,1.78,55.2,High
+IMG-20250920-WA1238.jpg,Alligator Cracks_,Alligator_Cracks_,1.79,54.91,High
+IMG-20250921-WA0059.jpg,Alligator Cracks_,Alligator_Cracks_,1.85,54.95,High
+IMG-20250921-WA0454.jpg,Alligator Cracks_,Transverse_,1.68,48.95,Low
+IMG-20250921-WA0497.jpg,Alligator Cracks_,Pothole_,1.79,52.95,Low
+IMG-20250921-WA0505.jpg,Alligator Cracks_,Longitudinal_Cracks_,1.6,44.84,Low
+IMG-20250921-WA0513.jpg,Alligator Cracks_,Transverse_,1.56,44.94,Low
+IMG_20250727_152723.jpg,Alligator Cracks_,Pothole_,1.8,53.21,Low
+IMG_20250727_152814.jpg,Alligator Cracks_,Alligator_Cracks_,1.87,56.92,High
+IMG-20250920-WA0017.jpg,Longitudinal Cracks_,Longitudinal_Cracks_,1.76,55.44,Low
+IMG-20250920-WA0063.jpg,Longitudinal Cracks_,Longitudinal_Cracks_,1.87,59.47,Low
+IMG-20250920-WA0084.jpg,Longitudinal Cracks_,Longitudinal_Cracks_,1.85,57.58,Low
+IMG-20250920-WA0111.jpg,Longitudinal Cracks_,Pothole_,1.77,54.42,Low
+IMG-20250920-WA0221.jpg,Longitudinal Cracks_,Longitudinal_Cracks_,1.87,60.07,Low
+IMG-20250920-WA0239.jpg,Longitudinal Cracks_,Longitudinal_Cracks_,1.82,57.6,Low
+IMG-20250920-WA0262.jpg,Longitudinal Cracks_,Longitudinal_Cracks_,1.81,58.26,Low
+IMG-20250920-WA0393.jpg,Longitudinal Cracks_,Longitudinal_Cracks_,1.77,56.33,Low
+IMG-20250920-WA0438.jpg,Longitudinal Cracks_,Longitudinal_Cracks_,1.76,55.25,Low
+IMG-20250920-WA0442.jpg,Longitudinal Cracks_,Longitudinal_Cracks_,1.74,55.15,Low
+IMG-20250920-WA0492.jpg,Longitudinal Cracks_,Longitudinal_Cracks_,1.89,59.45,Low
+IMG-20250920-WA0496.jpg,Longitudinal Cracks_,Longitudinal_Cracks_,1.9,59.72,Low
+IMG-20250920-WA0518.jpg,Longitudinal Cracks_,Longitudinal_Cracks_,1.89,59.23,Low
+IMG-20250920-WA0524.jpg,Longitudinal Cracks_,Longitudinal_Cracks_,1.89,59.59,Low
+IMG-20250920-WA0533.jpg,Longitudinal Cracks_,Longitudinal_Cracks_,1.9,60.65,Low
+IMG-20250920-WA0538.jpg,Longitudinal Cracks_,Longitudinal_Cracks_,1.76,56.48,Low
+IMG-20250920-WA0549.jpg,Longitudinal Cracks_,Longitudinal_Cracks_,1.85,58.88,Low
+IMG-20250920-WA1064.jpg,Longitudinal Cracks_,Longitudinal_Cracks_,1.92,60.76,Low
+IMG-20250920-WA1089.jpg,Longitudinal Cracks_,Longitudinal_Cracks_,1.84,58.06,Low
+IMG-20250920-WA1214.jpg,Longitudinal Cracks_,Longitudinal_Cracks_,1.89,59.37,Low
+IMG-20250920-WA1361.jpg,Longitudinal Cracks_,Transverse_,1.8,56.65,Low
+IMG-20250920-WA1369.jpg,Longitudinal Cracks_,Transverse_,1.76,55.37,Low
+IMG-20250920-WA1379.jpg,Longitudinal Cracks_,Transverse_,1.67,51.65,Low
+IMG-20250920-WA1404.jpg,Longitudinal Cracks_,Transverse_,1.76,55.69,Low
+IMG-20250920-WA1460.jpg,Longitudinal Cracks_,Longitudinal_Cracks_,1.75,53.99,Low
+IMG-20250920-WA1501.jpg,Longitudinal Cracks_,Transverse_,1.77,55.53,Low
+IMG-20250920-WA1513.jpg,Longitudinal Cracks_,Longitudinal_Cracks_,1.75,55.5,Low
+IMG-20250920-WA1523.jpg,Longitudinal Cracks_,Longitudinal_Cracks_,1.72,50.98,Low
+IMG-20250921-WA0165.jpg,Longitudinal Cracks_,Longitudinal_Cracks_,1.48,41.73,Low
+IMG-20250921-WA0240.jpg,Longitudinal Cracks_,Longitudinal_Cracks_,1.53,42.4,Low
+IMG-20250921-WA0253.jpg,Longitudinal Cracks_,Longitudinal_Cracks_,1.45,38.22,Low
+IMG-20250921-WA0260.jpg,Longitudinal Cracks_,Longitudinal_Cracks_,1.43,37.03,Low
+IMG-20250921-WA0264.jpg,Longitudinal Cracks_,Longitudinal_Cracks_,1.53,43.37,Low
+IMG-20250921-WA0277.jpg,Longitudinal Cracks_,Longitudinal_Cracks_,1.53,44.02,Low
+IMG-20250921-WA0281.jpg,Longitudinal Cracks_,Longitudinal_Cracks_,1.49,41.58,Low
+IMG-20250921-WA0283.jpg,Longitudinal Cracks_,Longitudinal_Cracks_,1.52,41.04,Low
+IMG-20250921-WA0289.jpg,Longitudinal Cracks_,Longitudinal_Cracks_,1.47,41.45,Low
+IMG-20250727-WA0023.jpg,Pothole_,Pothole_,1.86,52.79,Low
+IMG-20250727-WA0062.jpg,Pothole_,Pothole_,1.8,51.59,Low
+IMG-20250727-WA0070.jpg,Pothole_,Pothole_,1.89,55.2,Low
+IMG-20250727-WA0073.jpg,Pothole_,Pothole_,1.96,57.53,Low
+IMG-20250727-WA0082.jpg,Pothole_,Pothole_,1.85,54.63,Low
+IMG-20250920-WA0217.jpg,Pothole_,Pothole_,1.87,52.58,Low
+IMG-20250921-WA0222.jpg,Pothole_,Pothole_,1.83,55.79,Low
+IMG-20250921-WA0258.jpg,Pothole_,Pothole_,1.74,52.06,Low
+IMG-20250921-WA0262.jpg,Pothole_,Pothole_,1.87,54.73,Low
+IMG-20250921-WA0427.jpg,Pothole_,Pothole_,1.89,57.02,Low
+IMG-20250921-WA0462.jpg,Pothole_,Pothole_,1.77,52.86,Low
+IMG-20250921-WA0476.jpg,Pothole_,Pothole_,1.77,53.36,Low
+IMG_20250727_153630.jpg,Pothole_,Pothole_,2.06,53.34,Low
+IMG_20250727_154409.jpg,Pothole_,Pothole_,1.84,53.19,Low
+IMG_20250727_161610.jpg,Pothole_,Pothole_,1.82,50.58,Low
+IMG_20250729_102422.jpg,Pothole_,Pothole_,1.76,51.53,Low
+IMG_20250729_102659.jpg,Pothole_,Pothole_,1.87,54.03,Low
+IMG_20250729_102803.jpg,Pothole_,Pothole_,1.74,48.66,Low
+IMG_20250729_102935.jpg,Pothole_,Pothole_,1.62,46.58,Low
+IMG_20250729_103105.jpg,Pothole_,Pothole_,1.7,50.52,Low
+IMG_20250729_103121.jpg,Pothole_,Pothole_,1.74,51.87,Low
+IMG_20250729_103343.jpg,Pothole_,Pothole_,1.67,47.15,Low
+IMG_20250729_104043.jpg,Pothole_,Pothole_,1.64,45.03,Low
+IMG_20250729_104219.jpg,Pothole_,Pothole_,1.72,49.09,Low
+IMG_20250729_104257.jpg,Pothole_,Pothole_,1.69,49.67,Low
+IMG_20250729_104328.jpg,Pothole_,Pothole_,1.75,49.45,Low
+IMG_20250729_104430.jpg,Pothole_,Pothole_,1.7,48.27,Low
+IMG_20250729_104450.jpg,Pothole_,Pothole_,1.68,46.74,Low
+IMG_20250729_104454.jpg,Pothole_,Pothole_,1.69,47.82,Low
+IMG_20250729_104530.jpg,Pothole_,Pothole_,1.7,48.79,Low
+IMG_20250729_104542.jpg,Pothole_,Pothole_,1.71,46.96,Low
+IMG_20250729_104604.jpg,Pothole_,Transverse_,1.74,51.06,Low
+IMG_20250729_104610.jpg,Pothole_,Pothole_,1.73,48.29,Low
+IMG_20250729_104630.jpg,Pothole_,Pothole_,1.79,50.21,Low
+IMG_20250729_104843.jpg,Pothole_,Pothole_,1.74,49.19,Low
+IMG_20250729_105034.jpg,Pothole_,Pothole_,1.68,48.46,Low
+IMG_20250921_105934.jpg,Pothole_,Pothole_,1.79,50.71,Low
+IMG_20250921_110252.jpg,Pothole_,Pothole_,1.78,50.46,Low
+IMG_20250921_111141(1).jpg,Pothole_,Pothole_,1.74,51.15,Low
+IMG_20250921_111521.jpg,Pothole_,Pothole_,1.69,45.94,Low
+IMG_20251106_164630.jpg,Pothole_,Pothole_,1.73,52.1,Low
+IMG_20251106_164850.jpg,Pothole_,Alligator_Cracks_,1.79,53.73,High
+IMG-20250920-WA0022.jpg,Transverse_,Transverse_,1.66,50.67,Low
+IMG-20250920-WA0041.jpg,Transverse_,Transverse_,1.86,58.64,Low
+IMG-20250920-WA0073.jpg,Transverse_,Transverse_,1.9,59.25,Low
+IMG-20250920-WA0113.jpg,Transverse_,Transverse_,1.82,56.96,Low
+IMG-20250920-WA0137.jpg,Transverse_,Transverse_,1.89,58.61,Low
+IMG-20250920-WA0146.jpg,Transverse_,Transverse_,1.78,55.99,Low
+IMG-20250920-WA0149.jpg,Transverse_,Transverse_,1.89,58.44,Low
+IMG-20250920-WA0157.jpg,Transverse_,Transverse_,1.85,56.07,Low
+IMG-20250920-WA0160(1).jpg,Transverse_,Transverse_,1.83,55.87,Low
+IMG-20250920-WA0165.jpg,Transverse_,Transverse_,1.84,56.41,Low
+IMG-20250920-WA0203.jpg,Transverse_,Transverse_,1.77,54.09,Low
+IMG-20250920-WA0215.jpg,Transverse_,Transverse_,1.7,53.57,Low
+IMG-20250920-WA0217.jpg,Transverse_,Transverse_,1.73,54.24,Low
+IMG-20250920-WA0291.jpg,Transverse_,Transverse_,1.66,50.64,Low
+IMG-20250920-WA0293.jpg,Transverse_,Transverse_,1.69,51.64,Low
+IMG-20250920-WA0341.jpg,Transverse_,Transverse_,1.82,56.98,Low
+IMG-20250920-WA0423.jpg,Transverse_,Longitudinal_Cracks_,1.75,55.79,Low
+IMG-20250920-WA0470.jpg,Transverse_,Transverse_,1.83,57.7,Low
+IMG-20250920-WA1007.jpg,Transverse_,Alligator_Cracks_,1.86,58.06,High
+IMG-20250920-WA1096.jpg,Transverse_,Transverse_,1.9,59.68,Low
+IMG-20250920-WA1098.jpg,Transverse_,Transverse_,1.91,60.41,Low
+IMG-20250920-WA1367.jpg,Transverse_,Longitudinal_Cracks_,1.76,55.69,Low
+IMG-20250920-WA1373.jpg,Transverse_,Transverse_,1.76,55.65,Low
+IMG-20250920-WA1378.jpg,Transverse_,Longitudinal_Cracks_,1.8,57.91,Low
+IMG-20250920-WA1392.jpg,Transverse_,Transverse_,1.69,51.91,Low
+IMG-20250920-WA1505.jpg,Transverse_,Longitudinal_Cracks_,1.75,55.69,Low
+IMG-20250920-WA1506.jpg,Transverse_,Transverse_,1.74,55.09,Low
+IMG-20250920-WA1521.jpg,Transverse_,Transverse_,1.78,56.51,Low
+IMG-20250921-WA0101.jpg,Transverse_,Longitudinal_Cracks_,1.53,45.42,Low
+IMG-20250921-WA0366.jpg,Transverse_,Transverse_,1.83,51.73,Low
+IMG-20250921-WA0385.jpg,Transverse_,Alligator_Cracks_,1.8,54.33,High
+IMG-20250921-WA0406.jpg,Transverse_,Longitudinal_Cracks_,1.74,53.7,Low
+IMG-20250921-WA0419.jpg,Transverse_,Transverse_,1.75,50.88,Low
+IMG-20250921-WA0420.jpg,Transverse_,Transverse_,1.84,56.37,Low
+IMG-20250921-WA0442.jpg,Transverse_,Transverse_,1.77,53.79,Low
+IMG_20250921_112521.jpg,Transverse_,Alligator_Cracks_,1.52,41.76,High
+IMG_20250921_113418.jpg,Transverse_,Alligator_Cracks_,1.51,42.39,High
+IMG_20250921_114555.jpg,Transverse_,Transverse_,1.51,44.58,Low
